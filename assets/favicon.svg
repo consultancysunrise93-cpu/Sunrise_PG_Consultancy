@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2B1A0E"/>
+      <stop offset="100%" stop-color="#170D06"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="50%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="32" y1="20" x2="32" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="50%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#bg)" stroke="url(#ring)" stroke-width="2"/>
+  <path d="M32 10V14M20 13.5L22.5 17M44 13.5L41.5 17M12 24L16 26M52 24L48 26" stroke="#FDE68A" stroke-width="2" stroke-linecap="round"/>
+  <path d="M18 37C18 29.268 24.268 23 32 23C39.732 23 46 29.268 46 37H18Z" fill="url(#sun)"/>
+  <path d="M12 39H52" stroke="#FDE68A" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M32 18V49" stroke="#FFFBEB" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M27 26C27 29.5 37 31 37 35C37 39 27 40.5 27 44" stroke="#FDE68A" stroke-width="2" stroke-linecap="round"/>
+  <path d="M37 26C37 29.5 27 31 27 35C27 39 37 40.5 37 44" stroke="#FDBA74" stroke-width="2" stroke-linecap="round"/>
+</svg>

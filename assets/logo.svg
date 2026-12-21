@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="crestBg" x1="12" y1="8" x2="108" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2B1A0E"/>
+      <stop offset="55%" stop-color="#1A0F07"/>
+      <stop offset="100%" stop-color="#382212"/>
+    </linearGradient>
+    <linearGradient id="goldRing" x1="16" y1="14" x2="104" y2="106" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="40%" stop-color="#F59E0B"/>
+      <stop offset="75%" stop-color="#EA580C"/>
+      <stop offset="100%" stop-color="#D68B3C"/>
+    </linearGradient>
+    <linearGradient id="sunOrb" x1="60" y1="30" x2="60" y2="76" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="45%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <linearGradient id="butterscotchStroke" x1="34" y1="24" x2="86" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF3C4"/>
+      <stop offset="50%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#D68B3C"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Rounded Luxury Seal -->
+  <rect x="4" y="4" width="112" height="112" rx="28" fill="url(#crestBg)"/>
+  <rect x="6" y="6" width="108" height="108" rx="26" stroke="url(#goldRing)" stroke-width="2.2"/>
+  <circle cx="60" cy="60" r="46" stroke="url(#goldRing)" stroke-width="1" stroke-opacity="0.42" stroke-dasharray="3 3"/>
+
+  <!-- Radiating Sunburst Rays -->
+  <g stroke="url(#butterscotchStroke)" stroke-width="2.2" stroke-linecap="round" opacity="0.9">
+    <path d="M60 17V24"/>
+    <path d="M40 22L43.5 28"/>
+    <path d="M80 22L76.5 28"/>
+    <path d="M25 35L30.5 39"/>
+    <path d="M95 35L89.5 39"/>
+    <path d="M19 52H26"/>
+    <path d="M101 52H94"/>
+  </g>
+
+  <!-- Rising Sun Orb -->
+  <path d="M35 66C35 52.193 46.193 41 60 41C73.807 41 85 52.193 85 66H35Z" fill="url(#sunOrb)"/>
+
+  <!-- Golden Horizon Waves -->
+  <path d="M23 68.5H97" stroke="#FDE68A" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M31 75.5H89" stroke="#EAB471" stroke-width="1.8" stroke-linecap="round" opacity="0.78"/>
+
+  <!-- Minimalist Medical Staff & Wings Crest -->
+  <path d="M60 33V89" stroke="#FFFBEB" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="60" cy="31" r="3.6" fill="#FDE68A"/>
+
+  <!-- Twin Wings -->
+  <path d="M58 37C50 32.5 41 33.5 36 37.5C42 39.5 49 40.5 57.5 41" stroke="#FFFBEB" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M62 37C70 32.5 79 33.5 84 37.5C78 39.5 71 40.5 62.5 41" stroke="#FFFBEB" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Intertwined Caduceus / Stethoscope Curves -->
+  <path d="M52 46C52 51 68 53 68 59C68 65 52 68 52 74C52 79 60 82 60 86" stroke="#1A0F07" stroke-width="4.2" stroke-linecap="round"/>
+  <path d="M52 46C52 51 68 53 68 59C68 65 52 68 52 74C52 79 60 82 60 86" stroke="#FDE68A" stroke-width="2.2" stroke-linecap="round"/>
+
+  <path d="M68 46C68 51 52 53 52 59C52 65 68 68 68 74C68 79 60 82 60 86" stroke="#1A0F07" stroke-width="4.2" stroke-linecap="round"/>
+  <path d="M68 46C68 51 52 53 52 59C52 65 68 68 68 74C68 79 60 82 60 86" stroke="#FDBA74" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- Base Architectural Pedestal Accent -->
+  <path d="M44 92C50 96 70 96 76 92" stroke="url(#goldRing)" stroke-width="2.4" stroke-linecap="round"/>
+</svg>
